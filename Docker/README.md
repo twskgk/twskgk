@@ -7,4 +7,4 @@
 - [Web Nginx](/Docker/Nginx/README.md)
 - [ALT_Linux](/Docker/ALT_Linux/README.md)
 - [Metasploitable2](/Docker/Metasploitable2/README.md)
-- [PostegreSQL](/Docker/PostgreSQL/README.md)
+- [PostgreSQL](/Docker/PostgreSQL/README.md)
