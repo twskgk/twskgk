@@ -59,7 +59,7 @@ docker run -d --name my-redis -p 6379:6379 redis:alpine
 ```shell
 docker exec -it my-redis redis-cli
 ```
-![alt text](image-2.png)
+![alt text](image-1.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
